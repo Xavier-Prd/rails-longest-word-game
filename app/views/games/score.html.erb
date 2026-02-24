@@ -1,0 +1,8 @@
+<div class="container">
+  <h1>Result</h1>
+  <p><%= @letters %></p>
+  <p>Tu as pris <%= @user_time.to_i %> secondes a trouver ton mot</p>
+  <p><%= @message %></p>
+  <p>Total de points: <%= session[:score] %></p>
+  <%= link_to "Play again", new_path %>
+</div>
